@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+
+    <!--CSS LANGSUNG DISINI-->
+    <style>
+        body {
+              font-family: Arial, sans-serif;
+      margin: 0;
+    }
+
+    nav {
+      background: #333;
+      padding: 15px;
+    }
+
+    nav a {
+      color: white;
+      margin-right: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .content {
+      padding: 20px;
+    }
+
+    /* INI KOTAK NYA */
+    .card {
+      border: 4px solid black;
+      padding: 20px;
+      background: #f2f2f2;
+      max-width: 500px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+    }
+
+    button {
+      padding: 10px 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="portofolio.html">Portofolio</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<!-- ISI -->
+ <div class="card">
+    <form onsubmit="return validasiForm()">
+        
+        <label>Nama</label><br>
+        <input type="text" id="nama"><br><br>
+
+        <label>Email</label><br>
+        <input type="email" id="email"><br><br>
+
+        <label>Pesan</label><br>
+        <textarea id="pesan"></textarea><br><br>
+
+        <button type="submit">Kirim</button>
+    </form>
+</div>
+</div>
+
+<!-- JAVASCRIPT DI SINI -->
+ <script src="js/script.js"></script>
+
+</body>
+</html>
